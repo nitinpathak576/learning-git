@@ -1,3 +1,6 @@
 hello everyone this is 1.txt
 
 yr me git diff padh rha huu mgr kux samjh nhii aa rha haii
+
+
+git reset padh tha hu
