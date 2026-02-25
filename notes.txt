@@ -4,3 +4,5 @@ yr me git diff padh rha huu mgr kux samjh nhii aa rha haii
 
 
 git reset padh tha hu
+
+hello mein new git ki branch me change kiya haii notes.txt koo
